@@ -1,0 +1,26 @@
+$main-orange-color:#ffc107;
+$main-black-color:#2a3030;
+$main-white-color:#fff;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.selector-for-some-widget {
+    box-sizing: content-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+%main-btn{
+    background-color: $main-orange-color;
+    color: $main-white-color;
+    padding: 10px 25px;
+    font-size: 20px;
+    margin-top: 30px;
+    text-decoration: none;   
+    border: none;
+    cursor: pointer;  
+}

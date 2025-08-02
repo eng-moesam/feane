@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feane</title>
+    <!-- bootstrap start -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- bootstrap end -->
+    <!-- font awsome start -->
+    <link rel="stylesheet" href="css/all.css">
+    <!-- font awsome end -->
+    <!-- start google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italianno&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- end google font -->
+    <!-- style css start -->
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+    <link rel="stylesheet" href="css/main.css">
+    <!-- style css end -->
+</head>
+
+<body>
+    <!-- Start Navbar Section -->
+    <nav class="navbar navbar-expand-lg  fixed-top ">
+        <div class="container align-items-center">
+            <a class="navbar-brand" href="#"><span>Feane</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-white fs-6"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ps-5 ">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white text-uppercase" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase" href="#">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase" href="#">Book Table</a>
+                    </li>
+                </ul>
+                <div class="button  my-sm-3 my-3 my-lg-0 mx-sm-auto  mx-lg-0 ">
+                    <a href="#"> <i class="fa-solid fa-cart-shopping text-white fs-6 "></i></a>
+                    <a href="#"> <i class="fa-solid fa-user text-white fs-6 "></i></a>
+                    <a href="#"> <i class="fa-solid fa-search text-white fs-6"></i></a>
+                    <a href="#" class="btn1 main-btn rounded-pill">Order Now</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!-- End Navbar Section -->
+    <!-- Start Landing Section -->
+    <div class="landing ">
+        <div class="container  align-items-center d-flex align-items-center justify-content-start-flex h-100">
+            <div class="align-items-center py-4 info-landing mt-5">
+                <h1 class="my-4">Fast Food Restaurant</h1>
+                <p class="my-5">Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia
+                    laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore, iste
+                    magni quos nihil ducimus libero ipsam.</p>
+                <a href="#" class="mt-4  main-btn rounded-pill">Order Now</a>
+            </div>
+        </div>
+    </div>
+    <!-- End Landing Section -->
+     <!-- Start Tow Box Section -->
+    <div class="tow-box">
+        <div class="container align-items-center text-center mx-auto py-5">
+            <div class="row text-center mx-auto g-2">
+                <div class="col-sm-5 col-md-5 col-lg-5 box-1 p-3 mx-auto my-2">
+                    <div class="row align-items-center text-center">
+                        <div class="col-sm-12 col-md-12 col-lg-6 img-box ms-3 mx-auto ">
+                            <img src="images/o1.jpg" alt="" class="img-fluid m-sm-auto">
+                        </div>
+                        <div class="col-sm-12 col-md-12 col-lg-6 info-box py-3">
+                            <h5 class="text-white">Tasty Thursdays</h5>
+                            <h3 class="text-white my-3">20% Off</h3>
+                            <a href="#" class="main-btn rounded-pill">Order Now<i
+                                    class="fa-solid fa-cart-shopping text-white"></i></a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-5 col-md-5 col-lg-5 box-1 p-3 mx-auto  my-2">
+                    <div class="row align-items-center text-center">
+                        <div class="col-sm-12 col-md-12 col-lg-6 img-box ms-3 mx-auto ">
+                            <img src="images/o2.jpg" alt="" class="img-fluid ">
+
+                        </div>
+                        <div class="col-sm-12 col-md-12 col-lg-6 info-box py-3">
+
+                            <h5 class="text-white">Pizza Days</h5>
+                            <h3 class="text-white my-3">15% Off</h3>
+                            <a href="#" class="main-btn rounded-pill">Order Now<i
+                                    class="fa-solid fa-cart-shopping text-white"></i></a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <!-- End Tow Box Section -->
+    <!-- Start Menu Section -->
+    <div class="menu ">
+        <div class="container">
+            <div class="title text-center">
+                <h2 class="py-3">Our Menu</h2>
+            </div>
+            <ul class="filters_menu py-4 d-flex justify-content-center align-items-center">
+                <li class="active rounded-pill" data-filter="*">All</li>
+                <li data-filter=".burger">Burger</li>
+                <li data-filter=".pizza">Pizza</li>
+                <li data-filter=".pasta">Pasta</li>
+                <li data-filter=".fries">Fries</li>
+            </ul>
+            <div class="row">
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f1.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f2.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f3.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f4.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f5.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f6.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f7.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f8.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-sm-6 col-md-6 col-lg-4 p-4">
+                    <div class="menu-inner-div ">
+                        <div class="img-menu align-items-center py-3 text-center">
+                            <img src="images/f9.png" alt="" class="">
+                        </div>
+                        <div class="info-menu p-3">
+                            <h5 class="text-white py-3">Delicious Pizza</h5>
+                            <p class="text-white py-1">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                velit, magnam voluptatem repellendus sed eaque
+                            </p>
+                            <div class="w-100 d-flex align-items-center price-div ">
+                                <span class="text-white">$20</span>
+                                <i class="fa-solid fa-cart-shopping ms-auto px-1 py-2 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="button mx-auto py-3 text-center">
+                <a href="#" class="rounded-pill main-btn">Load More</a>
+            </div>
+        </div>
+    </div>
+    <!-- End Menu Section -->
+    <!-- Start About Section -->
+    <div class="about py-5">
+        <div class="container">
+            <div class="row align-items-center ">
+                <div class="col-sm-6 col-md-6 col-lg-6 p-4">
+                    <div class="img-box">
+                        <img src="images/about-img.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-6 col-lg-6 p-4">
+                    <div class="info">
+                        <h2 class="text-white py-2">We Are Feane</h2>
+                        <p class="text-white-50 py-1">There are many variations of passages of Lorem Ipsum available,
+                            but the majority have suffered alteration in some form, by injected humour, or randomised
+                            words which don't look even slightly believable. If you are going to use a passage of Lorem
+                            Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.
+                            All</p>
+                        <button class="main-btn rounded-pill ">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End About Section -->
+    <!-- Start Form Section -->
+    <div class="form py-5">
+        <div class="container ">
+            <div class="heading_container ps-3">
+                <h2>Book A Table</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-6 p-4">
+                    <div class="form_container pt-3">
+                        <form action="">
+                            <div>
+                                <input type="text" class="form-control my-4 py-2" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <input type="text" class="form-control my-4 py-2" placeholder="Phone Number">
+                            </div>
+                            <div>
+                                <input type="email" class="form-control my-4 py-2" placeholder="Your Email">
+                            </div>
+                            <div>
+                                <input type="number" class="form-control my-4 py-2" placeholder="How many persons?"
+                                    min="1" max="10">
+                            </div>
+                            <div>
+                                <input type="date" class="form-control my-4 py-2">
+                            </div>
+                            <div class="btn_box">
+                                <button class="main-btn rounded-pill">Book Now</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 p-4">
+                    <div class="iframe ">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54695.30931321443!2d31.424039643789072!3d31.04137960545241!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f79db7a9053547%3A0xf8dab3bbed766c97!2z2KfZhNmF2YbYtdmI2LHYqdiMINin2YTZhdmG2LXZiNix2KkgKNmC2LPZhSAyKdiMINin2YTZhdmG2LXZiNix2KnYjCDZhdit2KfZgdi42Kkg2KfZhNiv2YLZh9mE2YrYqQ!5e0!3m2!1sar!2seg!4v1754141861243!5m2!1sar!2seg"
+                            max-width="500px" height="450px" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Form Section -->
+    <!-- Start Say About Section -->
+    <div class="say-about py-5">
+        <div class="contanier p-5">
+            <div class="title text-center mx-auto py-2">
+                <h2>What Says Our Customers</h2>
+            </div>
+            <div class="row p-5">
+                <div class="col-md-6 col-lg-6 p-4">
+                    <div class="box">
+                        <div class="detail-box p-3">
+                            <p class="text-white-50"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                            <h6 class="text-light">Mike Hamell</h6>
+                            <p class="text-light">magna aliqua</p>
+                        </div>
+                        <div class="img-box mt-3">
+                            <img src="images/client2.jpg" alt="" class="box-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 p-4">
+                    <div class="box">
+                        <div class="detail-box p-3">
+                            <p class="text-white-50"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                            <h6 class="text-light">Mike Hamell</h6>
+                            <p class="text-light">magna aliqua</p>
+                        </div>
+                        <div class="img-box mt-3 ">
+                            <img src="images/client1.jpg" alt="" class="box-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Say About Section -->
+    <!-- Start Footer Section -->
+    <div class="footer py-5 text-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-4 col-lg-4 p-4">
+                    <div class="box-in">
+                        <h5 class="text-light fs-2">Contact Us</h5>
+                        <div class="contact_link_box">
+                            <a href="#" class="d-block py-2"> <i class="fa fa-map-marker me-1"
+                                    aria-hidden="true"></i><span>Location</span></a>
+                            <a href="#" class="d-block py-2"><i class="fa fa-phone me-1"
+                                    aria-hidden="true"></i><span>Call +01 1234567890</span></a>
+                            <a href="#" class="d-block py-2"><i class="fa fa-envelope me-1"
+                                    aria-hidden="true"></i><span> demo@gmail.com</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-4 p-4">
+                    <div class="footer_detail pt-2">
+                        <h2 class="footer-logo text-light fs-2 ">Feane</h2>
+                        <p class="py-3 text-white-50">
+                            Necessary, making this the first true generator on the Internet. It uses a dictionary of
+                            over 200 Latin words, combined with
+                        </p>
+                        <div class="footer_social">
+                            <a href="#" class="py-2"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="py-2"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="py-2"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#" class="py-2"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="py-2"><i class="fa-brands fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-4 p-4">
+                    <div class="footer-col ">
+                        <h4 class="text-light ">Opening Hours</h4>
+                        <p class="text-light py-3 ">Everyday</p>
+                        <p class="text-white-50">10.00 Am -10.00 Pm</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="footer-info">
+                <p>©<span id="displayYear">2025</span> All Rights Reserved By<a href="#">Free Html Templates</a><br><br>
+                    ©<span id="displayYear"></span> Distributed By
+                    <a href="#" target="_blank">Developer</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer Section -->
+    <!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+    <!-- bootstrap js start -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- bootstrap js end -->
+    <!-- start google fonts -->
+    <!-- <script src="js/all.min.js"></script> -->
+    <!-- end google fonts -->
+    <!-- script js start -->
+    <script src="js/script.js"></script>
+    <!-- script js end -->
+</body>
+
+</html>
